@@ -1,12 +1,5 @@
 # Experiment 01 – V-I Characteristics of Zener Diode
 
-**Subject:** Electronic Circuits and Special Devices Laboratory  
-**Subject Code:** 19BM310  
-**Department:** Biomedical Engineering  
-**Date:** __________
-
----
-
 ## 1. Aim
 
 To study and plot the forward and reverse V-I characteristics of a Zener diode.
@@ -136,7 +129,3 @@ Plot voltage along the X-axis and current along the Y-axis.
 
 Thus, the forward and reverse V-I characteristics of the Zener diode were studied and plotted, and the Zener breakdown voltage was determined.
 
----
-
-**Department of Biomedical Engineering**  
-**Electronic Circuits and Special Devices Laboratory – 19BM310**
