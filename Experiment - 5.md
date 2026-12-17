@@ -55,25 +55,11 @@ Where,
 
 ## TABULATION:
 
-<table>
-<tr>
-<th rowspan="2">S.NO</th>
-<th rowspan="2">Capacitance C</th>
-<th colspan="2">Inductance</th>
-<th rowspan="2">Equivalent Inductance Leq = L1 + L2</th>
-<th rowspan="2">Theoretical Frequency (Hz)</th>
-<th rowspan="2">Time Period T (sec)</th>
-<th rowspan="2">Practical Frequency (Hz)</th>
-</tr>
-<tr>
-<th>L1</th>
-<th>L2</th>
-</tr>
-<tr><td>1</td><td>470pF</td><td>3mH</td><td>3mH</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td>470pF</td><td>3mH</td><td>4mH</td><td></td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td>470pF</td><td>3mH</td><td>5mH</td><td></td><td></td><td></td><td></td></tr>
-</table>
-
+| S.NO | Capacitance C (pF) | L1 (mH) | L2 (mH) | Leq (mH) | Theoretical Frequency (kHz) | Time Period T (μs) | Practical Frequency (kHz) |
+|---|---|---|---|---|---|---|---|
+| 1 | 470 | 3 | 3 | 6 | 94.8 | 10.55 | 90.0 |
+| 2 | 470 | 3 | 4 | 7 | 87.7 | 11.40 | 83.4 |
+| 3 | 470 | 3 | 5 | 8 | 82.1 | 12.18 | 78.0 |
 
 ### Equivalent Inductance:
 
