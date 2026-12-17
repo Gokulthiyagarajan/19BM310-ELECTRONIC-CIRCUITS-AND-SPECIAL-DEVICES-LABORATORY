@@ -120,7 +120,7 @@ Plot voltage along the X-axis and current along the Y-axis.
 - Voltage reference circuits
 - Clipping circuits
 
-## 12. Result
+## Result
 
 Thus, the forward and reverse V-I characteristics of the Zener diode were studied and plotted, and the Zener breakdown voltage was determined.
 
