@@ -1,123 +1,89 @@
-# Exp. No.: 2 – INPUT OUTPUT CHARACTERISTICS OF CE CONFIGURATION
+# Exp. No.: 2 – VOLTAGE REGULATION USING ZENER DIODE
 
-**Date:**
+**Date:** 
 
 ## AIM:
 
-To Plot the input and output characteristics of the transistor in CE mode, to determine the h - Parameters from the graph.
+To implement the Zener Diode as Voltage Regulator.
 
 ## APPARATUS REQUIRED:
 
 | S.NO | ITEM | SPECIFICATION | QTY |
 |---|---|---|---|
-| 1 | Transistor | BC107/BC547 | 1 |
-| 2 | Resistors | 1K | 2 |
-| 3 | Regulated power supply | DUAL(0-30) V | 1 |
-| 4 | Voltmeters | (0-1) V<br>(0-30) V | 1<br>1 |
-| 5 | Ammeters | (0-10) mA<br>(0-250)µA | 1<br>1 |
-| 6 | Bread board | - | 1 |
-| 7 | connecting wires | - | 1 bunch |
+| 1 | RPS (Regulated Power Supply) | (0-30) V | 1 |
+| 2 | Ammeter | (0-30) mA | 1 |
+| 3 | Voltmeter | (0-10) V<br>(0-1) V | 1<br>1 |
+| 4 | Connecting Wires | - | As Required |
+| 5 | Bread Board | - | 1 |
+| 6 | Resistors | 1KΩ | 1 |
+| 7 | Zener Diode | FZ 5V6 / FZ 6V2 | 1 |
 
 ## THEORY:
 
-A NPN function transistor consist of a silicon (or germanium) crystal in which a layer of p – type silicon is sandwiched between two layers of N – type silicon. The arrow on emitter lead specifies the direction of the current flow when the emitter – base Junction is biased in the forward direction since the conductivity of the BJT depends on both the majority and minority carriers it is called bipolar device. In CE configuration base is the i/p terminal, collector is the o/p terminal and emitter is common to both input and output. The ratio of change in Ic to change in base current Ib is known as Current amplification factor or current gain.
+Zener diodes have many of the same basic properties of ordinary semiconductor diodes. When forward biased, they conduct in the forward direction and have the same turn on voltage as ordinary diodes. For silicon this is about 0.6 volts.
 
-## FORMULEA USED:
+In the reverse direction, the operation of a Zener diode is quite different to an ordinary diode. For low voltages the diodes do not conduct as would be expected. However, once a certain voltage is reached the diode "breaks down" and current flows. Looking at the curves for a Zener diode, it can be seen that the voltage is almost constant regardless of the current carried. This means that a Zener diode provides a stable and known reference voltage. Hence they are used as Voltage regulators.
 
-- Input impedance, h<sub>ie</sub> = ∆V<sub>BE</sub> / ∆I<sub>B</sub> Ω, V<sub>CE</sub> constant
-- Output admittance, h<sub>oe</sub> = ∆I<sub>C</sub> / ∆V<sub>CE</sub> mho, I<sub>B</sub> constant
-- Forward current gain, h<sub>fe</sub> = ΔI<sub>C</sub> / ΔI<sub>B</sub>, V<sub>CE</sub> = constant
-- Reverse voltage gain, h<sub>re</sub> = ΔV<sub>BE</sub> / ΔV<sub>CE</sub>, I<sub>B</sub> = constant
+## CIRCUIT DIAGRAM:
 
-## INPUT CHARATERISTICS:
-
-<table>
-<tr><th colspan="2">VCE = 0V</th><th colspan="2">VCE = 5V</th><th colspan="2">VCE = 10V</th></tr>
-<tr><th>VBE (V)</th><th>IB (μA)</th><th>VBE (V)</th><th>IB (μA)</th><th>VBE (V)</th><th>IB (μA)</th></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-</table>
-
-## OUTPUT CHARACTERISTICS:
-
-<table>
-<tr><th colspan="2">IB = 10 μA</th><th colspan="2">IB = 20 μA</th><th colspan="2">IB = 30μA</th></tr>
-<tr><th>VCE (V)</th><th>IC (mA)</th><th>VCE (V)</th><th>IC (mA)</th><th>VCE (V)</th><th>IC (mA)</th></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-</table>
 
 ## PROCEDURE:
 
-### INPUT CHARACTERISTICS
+1. The connections are made as per the circuit diagram.
+2. Keep Load resistance R<sub>L</sub> constant.
+3. Vary the Input voltage and note down the corresponding output voltage.
+4. Now keep voltage constant vary the R<sub>L</sub> and note down the voltmeter corresponding reading.
+5. Plot the respective regulations graph.
 
-1. Connect as per the circuit diagram.
-2. Keep VCE constant (say 5v), vary VBE in steps of 0.1v and tabulate IB. Repeat for different constant values.
-3. Plot VBE vs IB and find the h – parameters.
+## TABULATION:
 
-### OUTPUT CHARACTERISTICS
+### LINE REGULATION:
 
-1. Connect as per the circuit diagram.
-2. Keep IB constant, vary VCE in steps of 1V and tabulate IC. Repeat for different IB values.
-3. Plot VCE vs Ic and find the h – parameters.
+Load Resistance R<sub>L</sub> = ______ KΩ
 
-## CALCULATION OF h PARAMETERS:
+| S.NO | Input Voltage V<sub>in</sub> (V) | Output Voltage V<sub>out</sub> (V) |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+| 9 | | |
+| 10 | | |
 
-### A) To find the parameter hfe (Current Gain):
+### LOAD REGULATION:
 
-**Step1:** Draw dotted vertical line corresponding to any constant Vce. This line will intersect the constant ib curves at different values of ic on Y- axis.
+Input Voltage V<sub>in</sub> = ______ V
 
-**Step:2** Note down the y- intercept corresponding to the constant ib curve.
+| S.NO | Load Resistance R<sub>L</sub> (KΩ) | Output Voltage V<sub>out</sub> (V) |
+|---|---|---|
+| 1 | | |
+| 2 | | |
+| 3 | | |
+| 4 | | |
+| 5 | | |
+| 6 | | |
+| 7 | | |
+| 8 | | |
+| 9 | | |
+| 10 | | |
 
-**Step3:** Let the intersecting points be ic1 and ic2 on two different curves of Ibsay ib1 and ib2
+## MODEL GRAPH:
 
-**Step 4:** Calculate
+### LOAD REGULATION:
 
-$$h_{fe} = \left.\frac{\Delta i_c}{\Delta i_b}\right|_{v_{ce}\,=\,constant} = \frac{i_{c2}-i_{c1}}{i_{b2}-i_{b1}}$$
+- X-axis: R<sub>L</sub> (KΩ)
+- Y-axis: V<sub>out</sub> (V)
 
-### B) To find the parameter hoe (Output Admittance):
 
-**Step1:** Draw dotted vertical lines on one of the output characteristics curve corresponding to any two constant Vce values. This line will intersect the constant ib curves at different values of ic on Y-axis.
+### LINE REGULATION:
 
-**Step 2:** Let the intersecting points be ic1 and ic2 on same curve of Ib constant
-
-**Step3:** Calculate
-
-$$h_{oe} = \left.\frac{\Delta i_c}{\Delta V_{ce}}\right|_{i_b\,=\,constant} = \frac{i_{c2}-i_{c1}}{V_{ce2}-V_{ce1}}$$
-
-### C) To find the parameter hie (Input Impedance):
-
-**Step1:** Draw dotted vertical lines on one of the input characteristics curve corresponding to any two constant ib1 and ib2 values.
-
-**Step 2:** This line will intersect the constant Vce curves at different values of Vbe on Y- axis.
-
-**Step 3:** Calculate
-
-$$h_{ie} = \left.\frac{\Delta V_{be}}{\Delta i_b}\right|_{v_{ce}\,=\,constant} = \frac{V_{be2}-V_{be1}}{i_{b2}-i_{b1}}$$
-
-### D) To find the parameter hre (Voltage Gain):
-
-**Step1:** Draw dotted vertical line corresponding to any constant ib. This line will intersect the constant Vce curves at different values of Vbe on Y- axis.
-
-**Step:2** Note down the y- intercept corresponding to the constant Vce curve.
-
-**Step3:** Let the intersecting points be Vbe1 and Vbe2 on two different curves of Vce
-
-**Step 3:** Calculate
-
-$$h_{re} = \left.\frac{\Delta V_{be}}{\Delta V_{ce}}\right|_{i_b\,=\,constant} = \frac{V_{be2}-V_{be1}}{V_{ce2}-V_{ce1}}$$
+- X-axis: V<sub>in</sub> (V)
+- Y-axis: V<sub>out</sub> (V)
 
 ## RESULT:
 
-The input and output characteristics of transistor in CE mode is drawn and, the h parameters are calculated.
-
-- Input impedance, h<sub>ie</sub> = Ω
-- Output admittance, h<sub>oe</sub> = mho
-- Forward current gain, h<sub>fe</sub> =
-- Reverse voltage gain, h<sub>re</sub> =
+Thus the working of Zener diode as Voltage Regulator is implemented and verified.
