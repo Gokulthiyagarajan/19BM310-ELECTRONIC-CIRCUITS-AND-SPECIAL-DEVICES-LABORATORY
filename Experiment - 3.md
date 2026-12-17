@@ -47,8 +47,6 @@ $$g_m = \frac{\Delta I_D}{\Delta V_{GS}}$$
 ## CIRCUIT DIAGRAM:
 <img width="747" height="330" alt="Untitled Design" src="https://github.com/user-attachments/assets/b04ee8a8-720f-47bd-92cc-7b146c746e64" />
 
-## MODEL GRAPH:
-<img width="562" height="322" alt="image" src="https://github.com/user-attachments/assets/61550140-6a0d-4c0c-b450-ab13a33a563b" />
 
 ## DRAIN CHARACTERISTICS:
 
@@ -74,6 +72,9 @@ V<sub>DS</sub> = 3V
 | 3 | 2 | 2.5 |
 | 4 | 4 | 1.2 |
 | 5 | 6 | 0 |
+
+## MODEL GRAPH:
+<img width="562" height="322" alt="image" src="https://github.com/user-attachments/assets/61550140-6a0d-4c0c-b450-ab13a33a563b" />
 
 ## CALCULATION:
 
