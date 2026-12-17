@@ -43,8 +43,8 @@ A NPN function transistor consist of a silicon (or germanium) crystal in which a
 
 - Input impedance, h<sub>ie</sub> = ∆V<sub>BE</sub> / ∆I<sub>B</sub> Ω, V<sub>CE</sub> constant
 - Output admittance, h<sub>oe</sub> = ∆I<sub>C</sub> / ∆V<sub>CE</sub> mho, I<sub>B</sub> constant
-- Forward current gain, h<sub>fe</sub> = ΔI<sub>C</sub> / ΔI<sub>B</sub>, V<sub>CE</sub> = constant
-- Reverse voltage gain, h<sub>re</sub> = ΔV<sub>BE</sub> / ΔV<sub>CE</sub>, I<sub>B</sub> = constant
+- Forward current gain, h<sub>fe</sub> = ΔI<sub>C</sub> / ΔI<sub>B</sub>, V<sub>CE</sub> constant
+- Reverse voltage gain, h<sub>re</sub> = ΔV<sub>BE</sub> / ΔV<sub>CE</sub>, I<sub>B</sub> constant
 
 ## INPUT CHARACTERISTICS:
 
