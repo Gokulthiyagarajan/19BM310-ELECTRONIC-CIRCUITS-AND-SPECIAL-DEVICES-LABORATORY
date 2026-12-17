@@ -21,39 +21,6 @@ To plot the drain and transfer characteristics of JFET, to find drain resistance
 
 Field effect transistor is a semiconductor device that depends for its operation on the control of current by an electric field. Its operation depends on the flow of majority carriers only. It is therefore a unipolar device. It exhibits a high input resistance. An N-channel JFET consists of a N-type bar is sandwiched between two heavily doped P-type regions. Due to the concentration gradient, the depletion region is formed. On both sides of the semiconductor bar the ohmic contacts are made. One terminal is called source & other is called drain. Both the p-type regions are connected together.
 
-## CIRCUIT DIAGRAM:
-<img width="747" height="330" alt="Untitled Design" src="https://github.com/user-attachments/assets/b04ee8a8-720f-47bd-92cc-7b146c746e64" />
-
-## MODEL GRAPH:
-<img width="562" height="322" alt="image" src="https://github.com/user-attachments/assets/61550140-6a0d-4c0c-b450-ab13a33a563b" />
-
-
-## DRAIN CHARACTERISTICS:
-
-<table>
-<tr><th colspan="2">VGS = 0V</th><th colspan="2">VGS = -1V</th><th colspan="2">VGS = -2V</th></tr>
-<tr><th>VDS (V)</th><th>ID (mA)</th><th>VDS (V)</th><th>ID (mA)</th><th>VDS (V)</th><th>ID (mA)</th></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-</table>
-
-## TRANSFER CHARACTERISTICS:
-
-<table>
-<tr><th colspan="2">VDS = 3V</th></tr>
-<tr><th>VGS (V)</th><th>ID (mA)</th></tr>
-<tr><td>&nbsp;</td><td></td></tr>
-<tr><td>&nbsp;</td><td></td></tr>
-<tr><td>&nbsp;</td><td></td></tr>
-</table>
-
 ## PROCEDURE:
 
 ### DRAIN CHARACTERISTICS
@@ -75,6 +42,38 @@ $$r_d = \frac{\Delta V_{DS}}{\Delta I_D}$$
 5. The transconductance is found from the graph.
 
 $$g_m = \frac{\Delta I_D}{\Delta V_{GS}}$$
+
+
+## CIRCUIT DIAGRAM:
+<img width="747" height="330" alt="Untitled Design" src="https://github.com/user-attachments/assets/b04ee8a8-720f-47bd-92cc-7b146c746e64" />
+
+## MODEL GRAPH:
+<img width="562" height="322" alt="image" src="https://github.com/user-attachments/assets/61550140-6a0d-4c0c-b450-ab13a33a563b" />
+
+## DRAIN CHARACTERISTICS:
+
+| S.NO | VDS (V) at VGS = 0V | ID (mA) at VGS = 0V | VDS (V) at VGS = -1V | ID (mA) at VGS = -1V | VDS (V) at VGS = -2V | ID (mA) at VGS = -2V |
+|---|---|---|---|---|---|---|
+| 1 | 0 | 0 | 0 | 0 | 0 | 2 |
+| 2 | 2.5 | 2 | 2.5 | 1.6 | 2.5 | 2 |
+| 3 | 5 | 4 | 5 | 3.5 | 5 | 2.5 |
+| 4 | 5.5 | 5.2 | 5.5 | 4 | 5.5 | 2.5 |
+| 5 | 10 | 5.9 | 10 | 4 | 10 | 2.5 |
+| 6 | 10.5 | 6 | 10.5 | 4 | 10.5 | 2.5 |
+| 7 | 15 | 6 | 15 | 4 | 15 | 2.5 |
+| 8 | 15.5 | 6 | 15.5 | 4 | 15.5 | 2.5 |
+
+## TRANSFER CHARACTERISTICS:
+
+V<sub>DS</sub> = 3V
+
+| S.NO | V<sub>GS</sub> (V) | I<sub>D</sub> (mA) |
+|---|---|---|
+| 1 | 0 | 4 |
+| 2 | 1 | 3.3 |
+| 3 | 2 | 2.5 |
+| 4 | 4 | 1.2 |
+| 5 | 6 | 0 |
 
 ## CALCULATION:
 
