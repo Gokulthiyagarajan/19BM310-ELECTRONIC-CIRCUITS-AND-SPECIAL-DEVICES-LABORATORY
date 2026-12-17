@@ -37,9 +37,6 @@ Zener diodes are commonly used in voltage regulation and protection circuits.
 
 <img width="800" height="305" alt="image" src="https://github.com/user-attachments/assets/f0b24d71-099b-4a3d-b3cb-dc3d9e5a70e0" />
 
-## Model Graph
-<img width="720" height="350" alt="image" src="https://github.com/user-attachments/assets/e9188c12-6b97-47ac-a1e2-673f43514bb3" />
-
 ## Formula Used
 
 **Forward Resistance:**
@@ -91,13 +88,9 @@ Where:
 | 5 | 0.5 | 3.0 | 4.0 | 15.5 |
 | 6 | 0.6 | 5.4 | 4.1 | 20.5 |
 | 7 | 0.7 | 15.8 | 4.2 | 28.0 |
+
 ## Model Graph
-
-Plot voltage along the X-axis and current along the Y-axis.
-
-- Forward bias characteristics appear in the first quadrant.
-- Reverse bias characteristics appear in the third quadrant.
-- Identify the forward cut-in voltage and Zener breakdown voltage.
+<img width="720" height="350" alt="image" src="https://github.com/user-attachments/assets/e9188c12-6b97-47ac-a1e2-673f43514bb3" />
 
 ## Calculations
 
