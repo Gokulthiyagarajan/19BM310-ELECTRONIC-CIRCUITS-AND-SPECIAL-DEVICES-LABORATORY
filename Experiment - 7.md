@@ -22,37 +22,6 @@ To Plot the input and output characteristics of the transistor in CE mode, to de
 
 A NPN function transistor consist of a silicon (or germanium) crystal in which a layer of p – type silicon is sandwiched between two layers of N – type silicon. The arrow on emitter lead specifies the direction of the current flow when the emitter – base Junction is biased in the forward direction since the conductivity of the BJT depends on both the majority and minority carriers it is called bipolar device. In CE configuration base is the i/p terminal, collector is the o/p terminal and emitter is common to both input and output. The ratio of change in Ic to change in base current Ib is known as Current amplification factor or current gain.
 
-## FORMULEA USED:
-
-- Input impedance, h<sub>ie</sub> = ∆V<sub>BE</sub> / ∆I<sub>B</sub> Ω, V<sub>CE</sub> constant
-- Output admittance, h<sub>oe</sub> = ∆I<sub>C</sub> / ∆V<sub>CE</sub> mho, I<sub>B</sub> constant
-- Forward current gain, h<sub>fe</sub> = ΔI<sub>C</sub> / ΔI<sub>B</sub>, V<sub>CE</sub> = constant
-- Reverse voltage gain, h<sub>re</sub> = ΔV<sub>BE</sub> / ΔV<sub>CE</sub>, I<sub>B</sub> = constant
-
-## INPUT CHARATERISTICS:
-
-<table>
-<tr><th colspan="2">VCE = 0V</th><th colspan="2">VCE = 5V</th><th colspan="2">VCE = 10V</th></tr>
-<tr><th>VBE (V)</th><th>IB (μA)</th><th>VBE (V)</th><th>IB (μA)</th><th>VBE (V)</th><th>IB (μA)</th></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-</table>
-
-## OUTPUT CHARACTERISTICS:
-
-<table>
-<tr><th colspan="2">IB = 10 μA</th><th colspan="2">IB = 20 μA</th><th colspan="2">IB = 30μA</th></tr>
-<tr><th>VCE (V)</th><th>IC (mA)</th><th>VCE (V)</th><th>IC (mA)</th><th>VCE (V)</th><th>IC (mA)</th></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td></tr>
-</table>
-
 ## PROCEDURE:
 
 ### INPUT CHARACTERISTICS
@@ -66,6 +35,43 @@ A NPN function transistor consist of a silicon (or germanium) crystal in which a
 1. Connect as per the circuit diagram.
 2. Keep IB constant, vary VCE in steps of 1V and tabulate IC. Repeat for different IB values.
 3. Plot VCE vs Ic and find the h – parameters.
+
+## FORMULEA USED:
+
+- Input impedance, h<sub>ie</sub> = ∆V<sub>BE</sub> / ∆I<sub>B</sub> Ω, V<sub>CE</sub> constant
+- Output admittance, h<sub>oe</sub> = ∆I<sub>C</sub> / ∆V<sub>CE</sub> mho, I<sub>B</sub> constant
+- Forward current gain, h<sub>fe</sub> = ΔI<sub>C</sub> / ΔI<sub>B</sub>, V<sub>CE</sub> = constant
+- Reverse voltage gain, h<sub>re</sub> = ΔV<sub>BE</sub> / ΔV<sub>CE</sub>, I<sub>B</sub> = constant
+
+## INPUT CHARACTERISTICS:
+
+| S.NO | VBE (V) at VCE = 0V | IB (μA) at VCE = 0V | VBE (V) at VCE = 5V | IB (μA) at VCE = 5V | VBE (V) at VCE = 10V | IB (μA) at VCE = 10V |
+|---|---|---|---|---|---|---|
+| 1 | 0.02 | 3.42 | 0.02 | 3.42 | 0.02 | 3.76 |
+| 2 | 0.14 | 2.46 | 0.14 | 4.02 | 0.16 | 4.21 |
+| 3 | 0.30 | 3.08 | 0.30 | 4.86 | 0.30 | 4.77 |
+| 4 | 0.42 | 3.66 | 0.42 | 5.20 | 0.46 | 5.56 |
+| 5 | 0.56 | 4.47 | 0.56 | 6.50 | 0.60 | 6.41 |
+| 6 | 0.68 | 5.30 | 0.68 | 7.68 | 0.76 | 7.62 |
+| 7 | 0.82 | 6.47 | 0.82 | 8.82 | 0.88 | 8.73 |
+| 8 | 0.94 | 7.67 | 0.94 | 9.12 | 1.00 | 10.05 |
+| 9 | 1.12 | 9.92 | 1.12 | 10.83 | 1.14 | 11.90 |
+| 10 | 1.30 | 12.83 | 1.30 | 13.17 | 1.32 | 14.89 |
+
+## OUTPUT CHARACTERISTICS:
+
+| S.NO | VCE (V) at IB = 10μA | IC (mA) at IB = 10μA | VCE (V) at IB = 20μA | IC (mA) at IB = 20μA | VCE (V) at IB = 30μA | IC (mA) at IB = 30μA |
+|---|---|---|---|---|---|---|
+| 1 | 0.10 | 5.99 | 0.10 | 9.22 | 0.10 | 10.16 |
+| 2 | 0.80 | 39.94 | 0.70 | 55.80 | 0.70 | 78.42 |
+| 3 | 1.40 | 53.25 | 0.90 | 83.57 | 1.50 | 117.7 |
+| 4 | 2.00 | 57.48 | 2.20 | 90.06 | 2.20 | 124.7 |
+| 5 | 2.70 | 59.60 | 2.80 | 91.64 | 3.00 | 126.4 |
+| 6 | 3.30 | 59.98 | 3.40 | 92.27 | 3.80 | 130.0 |
+| 7 | 3.90 | 60.09 | 4.10 | 92.31 | 4.60 | 130.1 |
+| 8 | 4.70 | 60.13 | 4.90 | 92.32 | 5.30 | 130.1 |
+| 9 | 5.50 | 60.14 | 5.70 | 92.32 | 6.00 | 130.1 |
+| 10 | 6.20 | 60.14 | 6.30 | 92.32 | 6.70 | 130.1 |
 
 ## CALCULATION OF h PARAMETERS:
 
