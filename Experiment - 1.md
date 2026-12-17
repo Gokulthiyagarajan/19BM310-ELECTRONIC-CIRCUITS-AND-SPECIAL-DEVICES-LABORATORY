@@ -1,4 +1,4 @@
-# Experiment 01 – V-I Characteristics of Zener Diode
+# Exp. No.: 1 – V-I Characteristics of Zener Diode
 
 ## Aim
 
