@@ -66,26 +66,11 @@ T = Time period.
 
 ## TABULATION:
 
-## TABULATION:
-
-<table>
-<tr>
-<th rowspan="2">S.NO</th>
-<th rowspan="2">Inductance L (mH)</th>
-<th colspan="2">Capacitance</th>
-<th rowspan="2">Equivalent Capacitance Ceq</th>
-<th rowspan="2">Theoretical Frequency (Hz)</th>
-<th rowspan="2">Time Period T (sec)</th>
-<th rowspan="2">Practical Frequency (Hz)</th>
-</tr>
-<tr>
-<th>C1</th>
-<th>C2</th>
-</tr>
-<tr><td>1</td><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>2</td><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-<tr><td>3</td><td>&nbsp;</td><td></td><td></td><td></td><td></td><td></td><td></td></tr>
-</table>
+| S.NO | Inductance L (mH) | C1 (pF) | C2 (pF) | Ceq (pF) | Theoretical Frequency (kHz) | Time Period T (μs) | Practical Frequency (kHz) |
+|---|---|---|---|---|---|---|---|
+| 1 | 2 | 330 | 330 | 165.0 | 277.1 | 3.61 | 236.2 |
+| 2 | 2 | 330 | 470 | 193.9 | 255.6 | 3.91 | 242.8 |
+| 3 | 2 | 330 | 570 | 209.0 | 246.2 | 4.06 | 233.9 |
 
 ## CALCULATION:
 
