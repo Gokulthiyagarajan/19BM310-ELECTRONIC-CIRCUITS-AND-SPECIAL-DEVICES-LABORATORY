@@ -36,6 +36,9 @@ A NPN function transistor consist of a silicon (or germanium) crystal in which a
 2. Keep IB constant, vary VCE in steps of 1V and tabulate IC. Repeat for different IB values.
 3. Plot VCE vs Ic and find the h – parameters.
 
+## CIRCUIT DIAGRAM
+<img width="1222" height="531" alt="image" src="https://github.com/user-attachments/assets/db072551-b805-4123-a120-f6bf9c18f773" />
+
 ## FORMULEA USED:
 
 - Input impedance, h<sub>ie</sub> = ∆V<sub>BE</sub> / ∆I<sub>B</sub> Ω, V<sub>CE</sub> constant
@@ -72,6 +75,10 @@ A NPN function transistor consist of a silicon (or germanium) crystal in which a
 | 8 | 4.70 | 60.13 | 4.90 | 92.32 | 5.30 | 130.1 |
 | 9 | 5.50 | 60.14 | 5.70 | 92.32 | 6.00 | 130.1 |
 | 10 | 6.20 | 60.14 | 6.30 | 92.32 | 6.70 | 130.1 |
+
+
+## MODEL GRAPH 
+<img width="771" height="315" alt="image" src="https://github.com/user-attachments/assets/ce852cd9-2ebc-4f19-b86f-fecbe4c35a81" />
 
 ## CALCULATION OF h PARAMETERS:
 
