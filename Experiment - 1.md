@@ -1,10 +1,10 @@
 # Experiment 01 – V-I Characteristics of Zener Diode
 
-## 1. Aim
+## Aim
 
 To study and plot the forward and reverse V-I characteristics of a Zener diode.
 
-## 2. Apparatus Required
+## Apparatus Required
 
 | S.No | Apparatus | Range / Specification | Quantity |
 |---|---|---|---|
@@ -14,7 +14,7 @@ To study and plot the forward and reverse V-I characteristics of a Zener diode.
 | 4 | Ammeter | 0–30 mA, 0–100 mA | Each 1 |
 | 5 | Dual Regulated Power Supply | 0–30 V | 1 |
 
-## 3. Theory
+## Theory
 
 A Zener diode is a semiconductor device designed to operate in the reverse breakdown region.
 
@@ -27,23 +27,18 @@ In forward bias, it behaves like a normal PN junction diode. In reverse bias, a 
 
 Zener diodes are commonly used in voltage regulation and protection circuits.
 
-## 4. Circuit Diagram
+## Circuit Diagram
 
 ### Forward Bias
 
-- Connect the anode to the positive terminal of the power supply.
-- Connect the cathode to the negative terminal.
-- Connect the resistor and ammeter in series.
-- Connect the voltmeter across the Zener diode.
+<img width="613" height="202" alt="image" src="https://github.com/user-attachments/assets/2306ccc9-736e-4b36-94b9-1f93f608a88c" />
 
 ### Reverse Bias
 
-- Connect the cathode to the positive terminal of the power supply.
-- Connect the anode to the negative terminal.
-- Connect the resistor and ammeter in series.
-- Connect the voltmeter across the Zener diode.
+<img width="800" height="305" alt="image" src="https://github.com/user-attachments/assets/f0b24d71-099b-4a3d-b3cb-dc3d9e5a70e0" />
 
-## 5. Formula Used
+## Model Graph
+## Formula Used
 
 **Forward Resistance:**
 
@@ -60,7 +55,7 @@ Where:
 - Vʀ = Reverse voltage
 - Iʀ = Reverse current
 
-## 6. Procedure
+## Procedure
 
 ### Forward Bias
 
@@ -83,7 +78,7 @@ Where:
 7. Plot the graph between Vʀ and Iʀ.
 8. Determine the Zener breakdown voltage and reverse resistance.
 
-## 7. Observation Table
+## Observation Table
 
 | Forward Voltage (V) | Forward Current (mA) | Reverse Voltage (V) | Reverse Current (mA) |
 |---|---|---|---|
@@ -94,7 +89,7 @@ Where:
 | | | | |
 | | | | |
 
-## 8. Model Graph
+## Model Graph
 
 Plot voltage along the X-axis and current along the Y-axis.
 
@@ -102,14 +97,14 @@ Plot voltage along the X-axis and current along the Y-axis.
 - Reverse bias characteristics appear in the third quadrant.
 - Identify the forward cut-in voltage and Zener breakdown voltage.
 
-## 9. Calculations
+## Calculations
 
 - Forward Resistance (Rꜰ) = ______ Ω
 - Reverse Resistance (Rʀ) = ______ Ω
 - Forward Cut-in Voltage = ______ V
 - Zener Breakdown Voltage = ______ V
 
-## 10. Precautions
+## Precautions
 
 - Verify the circuit connections before switching on the power supply.
 - Increase the supply voltage gradually.
@@ -118,7 +113,7 @@ Plot voltage along the X-axis and current along the Y-axis.
 - Do not exceed the rated current of the Zener diode.
 - Convert current from mA to A while calculating resistance.
 
-## 11. Applications
+## Applications
 
 - Voltage regulation
 - Overvoltage protection
