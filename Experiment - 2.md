@@ -25,6 +25,7 @@ Zener diodes have many of the same basic properties of ordinary semiconductor di
 In the reverse direction, the operation of a Zener diode is quite different to an ordinary diode. For low voltages the diodes do not conduct as would be expected. However, once a certain voltage is reached the diode "breaks down" and current flows. Looking at the curves for a Zener diode, it can be seen that the voltage is almost constant regardless of the current carried. This means that a Zener diode provides a stable and known reference voltage. Hence they are used as Voltage regulators.
 
 ## CIRCUIT DIAGRAM:
+<img width="811" height="281" alt="image" src="https://github.com/user-attachments/assets/46464dc8-d681-43bc-a62e-227fe722c758" />
 
 
 ## PROCEDURE:
@@ -43,16 +44,14 @@ Load Resistance R<sub>L</sub> = ______ KΩ
 
 | S.NO | Input Voltage V<sub>in</sub> (V) | Output Voltage V<sub>out</sub> (V) |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | 4.5 | 2.0 |
+| 2 | 7.0 | 3.0 |
+| 3 | 7.5 | 3.2 |
+| 4 | 9.0 | 3.9 |
+| 5 | 11.3 | 4.6 |
+| 6 | 13.2 | 5.2 |
+| 7 | 15.0 | 5.2 |
+| 8 | 17.4 | 5.2 |
 
 ### LOAD REGULATION:
 
@@ -60,18 +59,20 @@ Input Voltage V<sub>in</sub> = ______ V
 
 | S.NO | Load Resistance R<sub>L</sub> (KΩ) | Output Voltage V<sub>out</sub> (V) |
 |---|---|---|
-| 1 | | |
-| 2 | | |
-| 3 | | |
-| 4 | | |
-| 5 | | |
-| 6 | | |
-| 7 | | |
-| 8 | | |
-| 9 | | |
-| 10 | | |
+| 1 | 0 | 0 |
+| 2 | 100 | 1.0 |
+| 3 | 200 | 1.8 |
+| 4 | 400 | 3.0 |
+| 5 | 600 | 3.2 |
+| 6 | 800 | 5.0 |
+| 7 | 1900 | 5.1 |
+| 8 | 2300 | 5.2 |
+| 9 | 2350 | 5.2 |
+| 10 | 2400 | 5.2 |
+| 11 | 2450 | 5.2 |
 
 ## MODEL GRAPH:
+<img width="577" height="216" alt="image" src="https://github.com/user-attachments/assets/2a12cf17-36ca-4947-8f74-f55f4b308038" />
 
 ### LOAD REGULATION:
 
