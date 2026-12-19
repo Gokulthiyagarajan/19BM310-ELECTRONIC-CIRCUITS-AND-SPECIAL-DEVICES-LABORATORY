@@ -92,10 +92,6 @@ Where:
 ## Model Graph
 <img width="720" height="350" alt="image" src="https://github.com/user-attachments/assets/e9188c12-6b97-47ac-a1e2-673f43514bb3" />
 
-## Graph (plotted from observed readings)
-
-<img width="720" alt="Zener diode V-I characteristics" src="images/exp1_zener_vi.png" />
-
 ## Calculations
 
 **Forward resistance** (taken on the steep part of the forward curve, between 0.6 V and 0.7 V):
