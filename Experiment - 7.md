@@ -126,11 +126,41 @@ $$h_{ie} = \left.\frac{\Delta V_{be}}{\Delta i_b}\right|_{v_{ce}\,=\,constant} =
 
 $$h_{re} = \left.\frac{\Delta V_{be}}{\Delta V_{ce}}\right|_{i_b\,=\,constant} = \frac{V_{be2}-V_{be1}}{V_{ce2}-V_{ce1}}$$
 
+## GRAPH (plotted from observed readings):
+
+<img width="800" alt="CE input and output characteristics" src="images/exp7_ce.png" />
+
+## CALCULATION (from the observed readings):
+
+### A) h<sub>fe</sub>: vertical line at V<sub>CE</sub> = 6 V on the output characteristics
+
+At V<sub>CE</sub> = 6 V: i<sub>c1</sub> = 60.14 mA (I<sub>B</sub> = 10 μA) and i<sub>c2</sub> = 130.1 mA (I<sub>B</sub> = 30 μA).
+
+$$h_{fe} = \frac{i_{c2}-i_{c1}}{i_{b2}-i_{b1}} = \frac{(130.1-60.14)\times10^{-3}}{(30-10)\times10^{-6}} = \frac{69.96\times10^{-3}}{20\times10^{-6}} \approx 3498$$
+
+### B) h<sub>oe</sub>: I<sub>B</sub> = 20 μA curve, active region V<sub>CE</sub> = 2.8 V → 6.3 V
+
+$$h_{oe} = \frac{i_{c2}-i_{c1}}{V_{ce2}-V_{ce1}} = \frac{(92.32-91.64)\times10^{-3}}{6.3-2.8} = \frac{0.68\times10^{-3}}{3.5} \approx 1.94\times10^{-4}\ \mho\ (194\ \mu\mho)$$
+
+### C) h<sub>ie</sub>: V<sub>CE</sub> = 5 V input curve, steep region V<sub>BE</sub> = 1.12 V → 1.30 V
+
+$$h_{ie} = \frac{V_{be2}-V_{be1}}{i_{b2}-i_{b1}} = \frac{1.30-1.12}{(13.17-10.83)\times10^{-6}} = \frac{0.18}{2.34\times10^{-6}} \approx 76.9\ \text{k}\Omega$$
+
+### D) h<sub>re</sub>: vertical line at I<sub>B</sub> = 10 μA on the input characteristics
+
+By interpolating the tables at I<sub>B</sub> = 10 μA: V<sub>be1</sub> = 1.033 V on the V<sub>CE</sub> = 5 V curve and V<sub>be2</sub> = 0.995 V on the V<sub>CE</sub> = 10 V curve.
+
+$$h_{re} = \frac{V_{be2}-V_{be1}}{V_{ce2}-V_{ce1}} = \frac{0.995-1.033}{10-5} = \frac{-0.038}{5} \approx -7.4\times10^{-3}\quad(|h_{re}| \approx 7.4\times10^{-3})$$
+
+> **Notes on recorded data:**
+> - h<sub>fe</sub> ≈ 3500 is far above what a BC107/BC547 can give (h<sub>fe</sub> ≈ 110–800). The I<sub>C</sub> values (60–130 mA at I<sub>B</sub> = 10–30 μA) are probably in the wrong unit, or I<sub>B</sub> was really 0.1–0.3 mA. In that case h<sub>fe</sub> ≈ 350, which is typical for a BC107B/BC547B. Check the meter ranges in your rough record.
+> - The input-characteristic V<sub>BE</sub> values (up to 1.3 V at only about 13 μA) are higher than the usual 0.6–0.7 V for silicon. This suggests the voltmeter was reading across the base resistor as well. The sign of h<sub>re</sub> is negative for the same reason. Normally h<sub>re</sub> is a small positive number of order 10<sup>−4</sup>–10<sup>−3</sup>.
+
 ## RESULT:
 
 The input and output characteristics of transistor in CE mode is drawn and, the h parameters are calculated.
 
-- Input impedance, h<sub>ie</sub> = Ω
-- Output admittance, h<sub>oe</sub> = mho
-- Forward current gain, h<sub>fe</sub> =
-- Reverse voltage gain, h<sub>re</sub> =
+- Input impedance, h<sub>ie</sub> ≈ 76.9 kΩ
+- Output admittance, h<sub>oe</sub> ≈ 1.94 × 10<sup>−4</sup> mho
+- Forward current gain, h<sub>fe</sub> ≈ 3498 (from the recorded readings; see note above)
+- Reverse voltage gain, h<sub>re</sub> ≈ 7.4 × 10<sup>−3</sup> (magnitude)

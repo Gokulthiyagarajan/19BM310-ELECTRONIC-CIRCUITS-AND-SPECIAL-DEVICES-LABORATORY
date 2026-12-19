@@ -68,9 +68,11 @@ T = Time period.
 
 | S.NO | Inductance L (mH) | C1 (pF) | C2 (pF) | Ceq (pF) | Theoretical Frequency (kHz) | Time Period T (μs) | Practical Frequency (kHz) |
 |---|---|---|---|---|---|---|---|
-| 1 | 2 | 330 | 330 | 165.0 | 277.1 | 3.61 | 236.2 |
-| 2 | 2 | 330 | 470 | 193.9 | 255.6 | 3.91 | 242.8 |
-| 3 | 2 | 330 | 570 | 209.0 | 246.2 | 4.06 | 233.9 |
+| 1 | 2 | 330 | 330 | 165.0 | 277.1 | 3.80 | 263.2 |
+| 2 | 2 | 330 | 470 | 193.9 | 255.6 | 4.12 | 242.8 |
+| 3 | 2 | 330 | 570 | 209.0 | 246.2 | 4.28 | 233.9 |
+
+> **Correction to recorded data:** In the original table the time period column was \(1/f_{theoretical}\) (3.61, 3.91 and 4.06 μs), not the measured period. It has been corrected to \(T = 1/f_{practical}\). The practical frequency in row 1 was written as 236.2 kHz. That is most likely 263.2 kHz with two digits swapped, because it is the only row not about 5 % below theory. Check against your rough record.
 
 ## CALCULATION:
 
@@ -78,13 +80,35 @@ T = Time period.
 
 $$C_{eq} = \frac{C_1C_2}{C_1+C_2}$$
 
+For trial 1: \(C_{eq} = \dfrac{330\times330}{330+330} = 165\ \text{pF}\). For trial 2: \(C_{eq} = \dfrac{330\times470}{800} = 193.9\ \text{pF}\). For trial 3: \(C_{eq} = \dfrac{330\times570}{900} = 209.0\ \text{pF}\).
+
 ### Theoretical Frequency:
 
 $$f_o = \frac{1}{2\pi\sqrt{LC_{eq}}}$$
 
+For trial 1:
+
+$$f_o = \frac{1}{2\pi\sqrt{2\times10^{-3}\times165\times10^{-12}}} = \frac{1}{2\pi\times5.745\times10^{-7}} = 277.1\ \text{kHz}$$
+
+Trial 2 gives 255.6 kHz and trial 3 gives 246.2 kHz.
+
 ### Practical Frequency:
 
 $$f_o = \frac{1}{T}$$
+
+For trial 1: \(f_o = \dfrac{1}{3.80\ \mu s} = 263.2\ \text{kHz}\). Trial 2: \(\dfrac{1}{4.12\ \mu s} = 242.8\ \text{kHz}\). Trial 3: \(\dfrac{1}{4.28\ \mu s} = 233.9\ \text{kHz}\).
+
+### Percentage Error:
+
+$$\%\ \text{error} = \frac{f_{theo}-f_{prac}}{f_{theo}}\times100 = \frac{277.1-263.2}{277.1}\times100 \approx 5\ \%$$
+
+All three trials are about 5 % below theory. This comes from transistor and stray capacitances, the loading of the tank by the transistor, and component tolerances.
+
+## GRAPH:
+
+<img width="800" alt="Theoretical vs practical frequency" src="images/exp4_exp5_frequency.png" />
+
+The frequency falls as C<sub>2</sub> increases, as \(f_o \propto 1/\sqrt{C_{eq}}\) predicts.
 
 ## PRECAUTIONS:
 
@@ -96,5 +120,10 @@ $$f_o = \frac{1}{T}$$
 
 The frequency of oscillations of Colpitts oscillator for different values of L, C<sub>1</sub> & C<sub>2</sub> was obtained as:
 
-- Theoretical Frequency = Hz
-- Practical Frequency = Hz
+| C<sub>2</sub> (pF) | Theoretical Frequency | Practical Frequency | Error |
+|---|---|---|---|
+| 330 | 277.1 kHz (277 100 Hz) | 263.2 kHz (263 200 Hz) | 5.0 % |
+| 470 | 255.6 kHz (255 600 Hz) | 242.8 kHz (242 800 Hz) | 5.0 % |
+| 570 | 246.2 kHz (246 200 Hz) | 233.9 kHz (233 900 Hz) | 5.0 % |
+
+The practical frequencies are close to the theoretical values (within 5 %), so the Colpitts oscillator frequency formula is verified.

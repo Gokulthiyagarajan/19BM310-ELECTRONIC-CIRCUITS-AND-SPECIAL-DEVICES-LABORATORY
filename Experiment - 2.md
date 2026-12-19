@@ -40,7 +40,7 @@ In the reverse direction, the operation of a Zener diode is quite different to a
 
 ### LINE REGULATION:
 
-Load Resistance R<sub>L</sub> = ______ KΩ
+Load Resistance R<sub>L</sub> ≈ 0.8 KΩ (series resistor R<sub>S</sub> = 1 KΩ)
 
 | S.NO | Input Voltage V<sub>in</sub> (V) | Output Voltage V<sub>out</sub> (V) |
 |---|---|---|
@@ -55,9 +55,9 @@ Load Resistance R<sub>L</sub> = ______ KΩ
 
 ### LOAD REGULATION:
 
-Input Voltage V<sub>in</sub> = ______ V
+Input Voltage V<sub>in</sub> ≈ 11 V (series resistor R<sub>S</sub> = 1 KΩ)
 
-| S.NO | Load Resistance R<sub>L</sub> (KΩ) | Output Voltage V<sub>out</sub> (V) |
+| S.NO | Load Resistance R<sub>L</sub> (Ω) | Output Voltage V<sub>out</sub> (V) |
 |---|---|---|
 | 1 | 0 | 0 |
 | 2 | 100 | 1.0 |
@@ -76,7 +76,7 @@ Input Voltage V<sub>in</sub> = ______ V
 
 ### LOAD REGULATION:
 
-- X-axis: R<sub>L</sub> (KΩ)
+- X-axis: R<sub>L</sub> (Ω)
 - Y-axis: V<sub>out</sub> (V)
 
 
@@ -85,6 +85,39 @@ Input Voltage V<sub>in</sub> = ______ V
 - X-axis: V<sub>in</sub> (V)
 - Y-axis: V<sub>out</sub> (V)
 
+## GRAPH (plotted from observed readings):
+
+<img width="800" alt="Line and load regulation" src="images/exp2_regulation.png" />
+
+## CALCULATION:
+
+**Regulated output (Zener) voltage:** V<sub>Z</sub> = 5.2 V (output stays constant at 5.2 V in both tests)
+
+**Line regulation** (regulated region, V<sub>in</sub> = 13.2 V → 17.4 V, R<sub>L</sub> constant):
+
+$$\text{Line regulation} = \frac{\Delta V_{out}}{\Delta V_{in}}\times100 = \frac{5.2-5.2}{17.4-13.2}\times100 = 0\ \%$$
+
+**Load regulation** (regulated region; V<sub>NL</sub> at R<sub>L</sub> = 2450 Ω, V<sub>FL</sub> at R<sub>L</sub> = 1900 Ω):
+
+$$\text{Load regulation} = \frac{V_{NL}-V_{FL}}{V_{FL}}\times100 = \frac{5.2-5.1}{5.1}\times100 \approx 1.96\ \%$$
+
+**Minimum load resistance for regulation** (V<sub>in</sub> = 11 V, R<sub>S</sub> = 1 kΩ):
+
+$$R_{L(min)} = \frac{R_S V_Z}{V_{in}-V_Z} = \frac{1000\times5.2}{11-5.2} \approx 897\ \Omega$$
+
+This agrees with the table: the output drops below 5.2 V when R<sub>L</sub> is less than about 0.9 kΩ.
+
+**Zener current at the highest input** (V<sub>in</sub> = 17.4 V, R<sub>L</sub> ≈ 0.8 kΩ):
+
+$$I_S = \frac{V_{in}-V_Z}{R_S} = \frac{17.4-5.2}{1000} = 12.2\ \text{mA},\quad I_L = \frac{5.2}{800} = 6.5\ \text{mA},\quad I_Z = I_S - I_L = 5.7\ \text{mA}$$
+
+> **Notes on recorded data:** The R<sub>L</sub> and V<sub>in</sub> values were blank in the original record. They were worked out from the unregulated part of the readings, where \(V_{out} = V_{in}R_L/(R_L+R_S)\): R<sub>L</sub> ≈ 0.69–0.8 kΩ and V<sub>in</sub> ≈ 11 V. Replace them with your actual settings if they differ. The load resistance column only makes sense in **Ω**, not KΩ, so the unit was corrected.
+
 ## RESULT:
 
 Thus the working of Zener diode as Voltage Regulator is implemented and verified.
+
+- Regulated output voltage V<sub>Z</sub> = 5.2 V
+- Line regulation (V<sub>in</sub> 13.2 V → 17.4 V) = 0 %
+- Load regulation (R<sub>L</sub> 1.9 kΩ → 2.45 kΩ) ≈ 1.96 %
+- Minimum load resistance for regulation ≈ 0.9 kΩ (at V<sub>in</sub> = 11 V)

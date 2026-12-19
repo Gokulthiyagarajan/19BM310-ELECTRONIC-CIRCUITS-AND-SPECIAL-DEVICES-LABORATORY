@@ -92,12 +92,32 @@ Where:
 ## Model Graph
 <img width="720" height="350" alt="image" src="https://github.com/user-attachments/assets/e9188c12-6b97-47ac-a1e2-673f43514bb3" />
 
+## Graph (plotted from observed readings)
+
+<img width="720" alt="Zener diode V-I characteristics" src="images/exp1_zener_vi.png" />
+
 ## Calculations
 
-- Forward Resistance (Rꜰ) = ______ Ω
-- Reverse Resistance (Rʀ) = ______ Ω
-- Forward Cut-in Voltage = ______ V
-- Zener Breakdown Voltage = ______ V
+**Forward resistance** (taken on the steep part of the forward curve, between 0.6 V and 0.7 V):
+
+$$R_F = \frac{\Delta V_F}{\Delta I_F} = \frac{0.7 - 0.6}{(15.8 - 5.4)\times10^{-3}} = \frac{0.1}{10.4\times10^{-3}} \approx 9.6\ \Omega$$
+
+**Reverse (dynamic Zener) resistance** (in the breakdown region, between 4.1 V and 4.2 V):
+
+$$R_R = \frac{\Delta V_R}{\Delta I_R} = \frac{4.2 - 4.1}{(28.0 - 20.5)\times10^{-3}} = \frac{0.1}{7.5\times10^{-3}} \approx 13.3\ \Omega$$
+
+**Forward cut-in voltage:** the forward current starts rising steeply at about 0.6 V, so the cut-in voltage is about 0.6 V.
+
+**Zener breakdown voltage:** the reverse current rises sharply after about 3.8–4.0 V and the voltage stays near 4.0–4.2 V. Extending the straight breakdown line down to \(I_R = 0\) gives ≈ 3.8 V. So **V<sub>Z</sub> ≈ 4.0 V**.
+
+| Parameter | Value |
+|---|---|
+| Forward Resistance (Rꜰ) | ≈ 9.6 Ω |
+| Reverse (Zener) Resistance (Rʀ) | ≈ 13.3 Ω |
+| Forward Cut-in Voltage | ≈ 0.6 V |
+| Zener Breakdown Voltage | ≈ 4.0 V |
+
+> **Note:** The apparatus list says the Zener diode is 5.8 V, but the readings show breakdown at about 4 V. Check which diode was actually used. The calculated values above come from the recorded readings.
 
 ## Precautions
 
@@ -117,5 +137,10 @@ Where:
 
 ## Result
 
-Thus, the forward and reverse V-I characteristics of the Zener diode were studied and plotted, and the Zener breakdown voltage was determined.
+Thus, the forward and reverse V-I characteristics of the Zener diode were studied and plotted.
+
+- Forward resistance R<sub>F</sub> ≈ 9.6 Ω
+- Reverse (Zener) resistance R<sub>R</sub> ≈ 13.3 Ω
+- Forward cut-in voltage ≈ 0.6 V
+- Zener breakdown voltage V<sub>Z</sub> ≈ 4.0 V
 
